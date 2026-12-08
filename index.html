@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Download QuestionTube for Android. Play quizzes, create questions and challenge your knowledge.">
+  <meta name="theme-color" content="#10152f">
+  <title>QuestionTube — Download the App</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; font-family: Arial, Helvetica, sans-serif;
+      color: #f8faff; background:
+      radial-gradient(circle at 15% 15%, rgba(104,85,255,.28), transparent 32%),
+      radial-gradient(circle at 85% 75%, rgba(0,195,255,.18), transparent 30%),
+      #0b1024; display: flex; align-items: center; justify-content: center;
+      padding: 28px 16px;
+    }
+    .wrap { width: 100%; max-width: 760px; }
+    .card {
+      overflow: hidden; border: 1px solid rgba(255,255,255,.13);
+      border-radius: 28px; background: rgba(19,27,59,.88);
+      box-shadow: 0 24px 80px rgba(0,0,0,.35);
+    }
+    header { text-align: center; padding: 48px 24px 34px; }
+    .logo {
+      width: 82px; height: 82px; margin: 0 auto 18px; border-radius: 24px;
+      display: grid; place-items: center; font-size: 39px; font-weight: 900;
+      background: linear-gradient(135deg,#7865ff,#16c7e8);
+      box-shadow: 0 12px 35px rgba(86,107,255,.35);
+    }
+    h1 { margin: 0; font-size: clamp(34px,7vw,52px); letter-spacing: -1.5px; }
+    .tagline { margin: 12px 0 0; color: #c4cbea; font-size: 17px; }
+    .content { padding: 30px 28px 34px; background: rgba(255,255,255,.035); }
+    h2 { margin: 0 0 10px; font-size: 25px; }
+    .desc { margin: 0; color: #c4cbea; line-height: 1.7; }
+    .features { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; margin: 25px 0 28px; }
+    .feature {
+      padding: 16px 12px; text-align: center; border-radius: 16px;
+      background: rgba(255,255,255,.06); color: #e8edff; font-size: 14px;
+    }
+    .feature b { display:block; font-size: 22px; margin-bottom: 8px; }
+    .download {
+      display: flex; justify-content: center; align-items: center; gap: 10px;
+      width: 100%; padding: 18px 22px; border-radius: 15px;
+      background: linear-gradient(100deg,#6c5cff,#168fe8); color: white;
+      text-decoration: none; font-size: 18px; font-weight: 800;
+      box-shadow: 0 12px 28px rgba(59,105,255,.28); transition: transform .2s, filter .2s;
+    }
+    .download:hover { transform: translateY(-2px); filter: brightness(1.08); }
+    .note { text-align:center; color:#aab5d8; font-size:12px; margin:14px 0 0; }
+    footer { padding: 18px; text-align:center; color:#8f9abc; font-size:12px; }
+    @media(max-width:520px) {
+      header { padding: 38px 18px 28px; }
+      .content { padding: 25px 18px 28px; }
+      .features { grid-template-columns: 1fr; }
+      .feature { display:flex; align-items:center; justify-content:center; gap:10px; }
+      .feature b { margin:0; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <header>
+        <div class="logo" aria-label="QuestionTube logo">Q</div>
+        <h1>QuestionTube</h1>
+        <p class="tagline">Learn · Play · Challenge</p>
+      </header>
+      <section class="content">
+        <h2>Challenge Your Knowledge!</h2>
+        <p class="desc">Discover questions, test what you know and take part in a community of quiz lovers. Download QuestionTube for Android and get started.</p>
+        <div class="features">
+          <div class="feature"><b>🧠</b>Play quizzes</div>
+          <div class="feature"><b>✍️</b>Create questions</div>
+          <div class="feature"><b>🏆</b>Challenge yourself</div>
+        </div>
+        <a class="download" href="QuestionTube.apk" download>
+          <span aria-hidden="true">⬇</span> DOWNLOAD APK
+        </a>
+        <p class="note">Android APK · Free download</p>
+      </section>
+      <footer>© <span id="year"></span> QuestionTube</footer>
+    </section>
+  </main>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
